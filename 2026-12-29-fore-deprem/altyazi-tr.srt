@@ -1,0 +1,147 @@
+1
+00:00:01,200 --> 00:00:03,950
+Aynı deprem, aynı bina, aynı zemin.
+
+2
+00:00:04,380 --> 00:00:06,500
+Biri yan yattı, diğeri ayakta.
+
+3
+00:00:06,830 --> 00:00:08,500
+Fark, toprağın altında.
+
+4
+00:00:09,180 --> 00:00:11,100
+Fore kazık depreme dayanıklı mı?
+
+5
+00:00:11,430 --> 00:00:13,000
+Kısa cevap: Evet.
+
+6
+00:00:13,100 --> 00:00:15,800
+Zemine göre hesaplanmış ve doğru yapılmış
+fore kazık,
+
+7
+00:00:15,800 --> 00:00:18,900
+deprem yükünü taşıyacak şekilde
+tasarlanır.
+
+8
+00:00:19,080 --> 00:00:21,600
+Ama tek başına yetmez. Nedenine bakalım.
+
+9
+00:00:22,600 --> 00:00:26,500
+Suya doygun gevşek kum, depremde sıvı gibi
+davranabilir.
+
+10
+00:00:26,500 --> 00:00:29,700
+Sarsıntı sırasında taneler arasındaki su
+basıncı yükselir
+
+11
+00:00:29,700 --> 00:00:32,200
+ve taneler birbirini tutamaz.
+
+12
+00:00:32,390 --> 00:00:33,800
+Buna sıvılaşma denir.
+
+13
+00:00:34,040 --> 00:00:38,000
+Üstündeki sığ temelli bina batabilir ya da
+yan yatabilir.
+
+14
+00:00:38,230 --> 00:00:42,100
+1999 depreminde Adapazarı'nda birçok
+binada bu görüldü.
+
+15
+00:00:43,290 --> 00:00:47,200
+Fore kazık bu tabakayı geçer ve sağlam
+zemine girer.
+
+16
+00:00:47,340 --> 00:00:50,800
+Binanın yükünü gevşek kuma değil, sağlam
+tabakaya taşır.
+
+17
+00:00:51,130 --> 00:00:54,100
+Kazık kumun içinde biterse, bu desteği
+kaybedebilir.
+
+18
+00:00:55,530 --> 00:00:58,000
+Deprem kazığı en çok iki yerden zorlar.
+
+19
+00:00:58,180 --> 00:01:02,800
+Birincisi kazığın başı: bina sallandıkça
+buraya yatay kuvvet gelir.
+
+20
+00:01:02,800 --> 00:01:06,000
+İkincisi, yumuşak ve sert tabakanın
+birleştiği yer:
+
+21
+00:01:06,160 --> 00:01:08,700
+zemin hareket ettikçe kazık burada eğilir.
+
+22
+00:01:08,940 --> 00:01:11,500
+Kazığın donatısı bu etkilere göre
+hesaplanır.
+
+23
+00:01:12,690 --> 00:01:14,700
+Hesap kadar imalat da önemli.
+
+24
+00:01:14,700 --> 00:01:17,700
+Beton, tremi borusuyla dipten yukarı doğru
+dökülür.
+
+25
+00:01:17,700 --> 00:01:20,200
+Borunun ucu hep betonun içinde kalır.
+
+26
+00:01:20,430 --> 00:01:23,300
+Beton sertleşince kazığın sürekliliği test
+edilir.
+
+27
+00:01:24,890 --> 00:01:27,800
+Peki, fore kazık kaç şiddetinde depreme
+dayanır?
+
+28
+00:01:27,940 --> 00:01:29,400
+Bunun tek bir rakamı yok.
+
+29
+00:01:29,560 --> 00:01:33,800
+Proje, binanın bulunduğu yerin deprem
+tehlikesine ve zeminine göre yapılır.
+
+30
+00:01:33,970 --> 00:01:35,600
+Siz şu üç soruyu sorun:
+
+31
+00:01:35,870 --> 00:01:37,300
+Zemin etüdü ne diyor?
+
+32
+00:01:37,430 --> 00:01:39,400
+Kazık hangi tabakaya giriyor?
+
+33
+00:01:39,590 --> 00:01:41,400
+Kazıklar test edildi mi?

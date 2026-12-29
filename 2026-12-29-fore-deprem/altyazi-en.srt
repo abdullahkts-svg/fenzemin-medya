@@ -1,0 +1,150 @@
+1
+00:00:01,200 --> 00:00:03,950
+Same earthquake, same building, same
+ground.
+
+2
+00:00:04,380 --> 00:00:06,500
+One tilted, the other is standing.
+
+3
+00:00:06,830 --> 00:00:08,500
+The difference is below the ground.
+
+4
+00:00:09,180 --> 00:00:11,100
+Are bored piles earthquake resistant?
+
+5
+00:00:11,430 --> 00:00:13,000
+Short answer: yes.
+
+6
+00:00:13,100 --> 00:00:15,800
+A bored pile designed for the ground and
+built correctly
+
+7
+00:00:15,800 --> 00:00:18,900
+is designed to carry earthquake loads.
+
+8
+00:00:19,080 --> 00:00:21,600
+But it is not enough on its own. Let us
+see why.
+
+9
+00:00:22,600 --> 00:00:26,500
+Loose, water-saturated sand can behave
+like a liquid in an earthquake.
+
+10
+00:00:26,500 --> 00:00:29,700
+Shaking raises the water pressure between
+the grains
+
+11
+00:00:29,700 --> 00:00:32,200
+and the grains lose contact.
+
+12
+00:00:32,390 --> 00:00:33,800
+This is called liquefaction.
+
+13
+00:00:34,040 --> 00:00:38,000
+A building on a shallow foundation above
+it can sink or tilt.
+
+14
+00:00:38,230 --> 00:00:42,100
+This was seen in many buildings in
+Adapazarı in the 1999 earthquake.
+
+15
+00:00:43,290 --> 00:00:47,200
+Bored piles pass through this layer into
+firm ground.
+
+16
+00:00:47,340 --> 00:00:50,800
+They carry the load to the firm layer, not
+to the loose sand.
+
+17
+00:00:51,130 --> 00:00:54,100
+If the pile ends inside the sand, it can
+lose this support.
+
+18
+00:00:55,530 --> 00:00:58,000
+An earthquake stresses the pile most in
+two places.
+
+19
+00:00:58,180 --> 00:01:02,800
+First, the pile head: the swaying building
+pushes it sideways.
+
+20
+00:01:02,800 --> 00:01:06,000
+Second, where the soft and hard layers
+meet:
+
+21
+00:01:06,160 --> 00:01:08,700
+as the ground moves, the pile bends here.
+
+22
+00:01:08,940 --> 00:01:11,500
+The pile reinforcement is designed for
+these effects.
+
+23
+00:01:12,690 --> 00:01:14,700
+Construction matters as much as design.
+
+24
+00:01:14,700 --> 00:01:17,700
+Concrete is placed from the bottom up
+through a tremie pipe.
+
+25
+00:01:17,700 --> 00:01:20,200
+The pipe tip always stays inside the
+concrete.
+
+26
+00:01:20,430 --> 00:01:23,300
+Once the concrete hardens, pile integrity
+is tested.
+
+27
+00:01:24,890 --> 00:01:27,800
+So what earthquake intensity can a bored
+pile withstand?
+
+28
+00:01:27,940 --> 00:01:29,400
+There is no single number.
+
+29
+00:01:29,560 --> 00:01:33,800
+The design follows the seismic hazard and
+the ground at the site.
+
+30
+00:01:33,970 --> 00:01:35,600
+Ask these three questions:
+
+31
+00:01:35,870 --> 00:01:37,300
+What does the soil investigation say?
+
+32
+00:01:37,430 --> 00:01:39,400
+Which layer does the pile reach?
+
+33
+00:01:39,590 --> 00:01:41,400
+Have the piles been tested?
