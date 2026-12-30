@@ -1,0 +1,130 @@
+1
+00:00:00,150 --> 00:00:02,450
+Same excavation, same building.
+
+2
+00:00:02,550 --> 00:00:04,250
+Why did one tilt?
+
+3
+00:00:04,700 --> 00:00:06,250
+The difference is the shoring.
+
+4
+00:00:07,500 --> 00:00:08,400
+What is shoring (iksa)?
+
+5
+00:00:08,600 --> 00:00:12,900
+Shoring is the support system that holds
+the soil at the edge of a deep excavation.
+
+6
+00:00:13,400 --> 00:00:16,100
+In Turkish regulation it is called an
+excavation support structure.
+
+7
+00:00:17,350 --> 00:00:20,750
+When soil is dug out, the ground at the
+edge loses its support.
+
+8
+00:00:21,000 --> 00:00:23,500
+Without measures it can slide into the
+pit.
+
+9
+00:00:23,900 --> 00:00:25,800
+Small cracks appear first.
+
+10
+00:00:25,800 --> 00:00:29,250
+Then the ground slides and the
+neighbouring building can tilt.
+
+11
+00:00:30,500 --> 00:00:31,800
+How does shoring prevent this?
+
+12
+00:00:32,000 --> 00:00:35,250
+First, bored piles are built before
+digging starts.
+
+13
+00:00:37,850 --> 00:00:40,100
+Then the excavation goes down stage by
+stage.
+
+14
+00:00:40,300 --> 00:00:43,000
+At each stage a reinforced concrete waler
+is built,
+
+15
+00:00:43,000 --> 00:00:45,150
+and the anchor is drilled and tensioned.
+
+16
+00:00:47,950 --> 00:00:51,100
+The anchor ties the wall to the firm
+ground behind it.
+
+17
+00:00:52,450 --> 00:00:54,200
+Then work moves down to the next stage.
+
+18
+00:00:57,500 --> 00:01:00,800
+All sides of the pit are supported the
+same way.
+
+19
+00:01:01,900 --> 00:01:03,300
+There is no single type of shoring.
+
+20
+00:01:03,400 --> 00:01:07,850
+It can use piles, anchors, soil nails or a
+diaphragm wall.
+
+21
+00:01:08,200 --> 00:01:13,300
+The choice depends on the soil, depth,
+groundwater and neighbouring buildings.
+
+22
+00:01:14,600 --> 00:01:16,150
+What does a shoring design do?
+
+23
+00:01:16,400 --> 00:01:21,600
+It calculates pile length, number of
+anchors and dig stages for the ground.
+
+24
+00:01:21,800 --> 00:01:25,600
+Movement of the wall and the neighbouring
+building is measured during digging.
+
+25
+00:01:26,850 --> 00:01:28,050
+Is there an excavation next to you?
+
+26
+00:01:28,200 --> 00:01:29,800
+Ask these three questions:
+
+27
+00:01:30,100 --> 00:01:31,450
+Was a soil investigation done?
+
+28
+00:01:31,600 --> 00:01:33,400
+Is there a shoring design?
+
+29
+00:01:33,800 --> 00:01:35,900
+Is the movement of your building being
+measured?

@@ -1,0 +1,125 @@
+1
+00:00:00,150 --> 00:00:02,450
+Aynı kazı, aynı bina.
+
+2
+00:00:02,550 --> 00:00:04,250
+Neden biri yan yattı?
+
+3
+00:00:04,700 --> 00:00:06,250
+Fark, iksada.
+
+4
+00:00:07,500 --> 00:00:08,400
+İksa nedir?
+
+5
+00:00:08,600 --> 00:00:12,900
+İksa, derin kazının kenarındaki toprağı
+tutan destek sistemidir.
+
+6
+00:00:13,400 --> 00:00:16,100
+Yönetmelikteki adı: kazı destek yapısı.
+
+7
+00:00:17,350 --> 00:00:20,750
+Toprak kazılınca, kenardaki zemin
+desteğini kaybeder.
+
+8
+00:00:21,000 --> 00:00:23,500
+Önlem yoksa kazıya doğru kayabilir.
+
+9
+00:00:23,900 --> 00:00:25,800
+Önce küçük çatlaklar görülür.
+
+10
+00:00:25,800 --> 00:00:29,250
+Sonra zemin kayar, komşu bina yan
+yatabilir.
+
+11
+00:00:30,500 --> 00:00:31,800
+İksa bunu nasıl önler?
+
+12
+00:00:32,000 --> 00:00:35,250
+Önce, kazı başlamadan fore kazıklar
+yapılır.
+
+13
+00:00:37,850 --> 00:00:40,100
+Sonra kazı kademe kademe iner.
+
+14
+00:00:40,300 --> 00:00:43,000
+Her kademede betonarme kuşak yapılır,
+
+15
+00:00:43,000 --> 00:00:45,150
+ankraj delinir ve gerilir.
+
+16
+00:00:47,950 --> 00:00:51,100
+Ankraj, duvarı arkadaki sağlam zemine
+bağlar.
+
+17
+00:00:52,450 --> 00:00:54,200
+Sonra bir alt kademeye geçilir.
+
+18
+00:00:57,500 --> 00:01:00,800
+Kazının bütün cepheleri aynı şekilde
+desteklenir.
+
+19
+00:01:01,900 --> 00:01:03,300
+Tek tip iksa yoktur.
+
+20
+00:01:03,400 --> 00:01:07,850
+Kazıklı, ankrajlı, zemin çivili ya da
+diyafram duvarlı olabilir.
+
+21
+00:01:08,200 --> 00:01:13,300
+Seçimi; zemin, kazı derinliği, yeraltı
+suyu ve komşu binalar belirler.
+
+22
+00:01:14,600 --> 00:01:16,150
+İksa projesi ne işe yarar?
+
+23
+00:01:16,400 --> 00:01:21,600
+Kazığın boyunu, ankrajın sayısını ve kazı
+kademelerini zemine göre hesaplar.
+
+24
+00:01:21,800 --> 00:01:25,600
+Kazı boyunca, duvarın ve komşu binanın
+hareketi ölçülür.
+
+25
+00:01:26,850 --> 00:01:28,050
+Yanınızda kazı mı var?
+
+26
+00:01:28,200 --> 00:01:29,800
+Şu üç soruyu sorun:
+
+27
+00:01:30,100 --> 00:01:31,450
+Zemin etüdü yapıldı mı?
+
+28
+00:01:31,600 --> 00:01:33,400
+İksa projesi var mı?
+
+29
+00:01:33,800 --> 00:01:35,900
+Binanızın hareketi ölçülüyor mu?
