@@ -1,0 +1,125 @@
+1
+00:00:00,000 --> 00:00:01,520
+Same earthquake.
+
+2
+00:00:01,520 --> 00:00:03,253
+Three buildings.
+
+3
+00:00:03,520 --> 00:00:05,935
+Which one shakes the most?
+
+4
+00:00:05,950 --> 00:00:08,458
+First, fast shaking.
+
+5
+00:00:08,725 --> 00:00:10,729
+The small house rattles.
+
+6
+00:00:10,959 --> 00:00:13,000
+The tower hardly moves.
+
+7
+00:00:13,389 --> 00:00:15,757
+Now, slow shaking.
+
+8
+00:00:16,006 --> 00:00:18,225
+The house just rides along.
+
+9
+00:00:18,622 --> 00:00:20,916
+And the tower starts to swing.
+
+10
+00:00:21,379 --> 00:00:23,987
+Every building has its own rhythm.
+
+11
+00:00:23,987 --> 00:00:25,361
+Short ones are quick.
+
+12
+00:00:25,361 --> 00:00:27,253
+Tall ones are slow.
+
+13
+00:00:27,557 --> 00:00:29,931
+When the ground matches that rhythm,
+
+14
+00:00:29,931 --> 00:00:32,215
+every push adds to the last one.
+
+15
+00:00:32,566 --> 00:00:35,430
+The swing grows, and grows.
+
+16
+00:00:35,566 --> 00:00:37,571
+That's called resonance.
+
+17
+00:00:37,809 --> 00:00:40,963
+In 1985, it hit Mexico City.
+
+18
+00:00:41,221 --> 00:00:43,916
+Part of the city stands on an old lake
+bed.
+
+19
+00:00:44,155 --> 00:00:47,080
+The soft clay moved back and forth,
+
+20
+00:00:47,080 --> 00:00:49,150
+about once every two seconds.
+
+21
+00:00:49,482 --> 00:00:51,842
+Most low buildings had little damage.
+
+22
+00:00:51,912 --> 00:00:55,309
+A 44-storey tower stood almost
+untouched.
+
+23
+00:00:55,351 --> 00:00:57,650
+It has a strong steel frame,
+
+24
+00:00:57,650 --> 00:00:59,921
+and piles that reach a hard layer,
+
+25
+00:00:59,921 --> 00:01:01,991
+33 metres down.
+
+26
+00:01:02,351 --> 00:01:04,374
+The worst hit were in the middle:
+
+27
+00:01:04,520 --> 00:01:06,814
+6 to 15 storeys.
+
+28
+00:01:07,136 --> 00:01:09,673
+So, tall or short?
+
+29
+00:01:10,136 --> 00:01:10,982
+Neither.
+
+30
+00:01:11,192 --> 00:01:12,996
+The one that shakes the most
+
+31
+00:01:12,996 --> 00:01:15,346
+is the one that matches the ground.

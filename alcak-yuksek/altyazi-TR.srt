@@ -1,0 +1,125 @@
+1
+00:00:00,000 --> 00:00:01,520
+Aynı deprem.
+
+2
+00:00:01,520 --> 00:00:03,253
+Üç bina.
+
+3
+00:00:03,520 --> 00:00:05,935
+En çok hangisi sallanır?
+
+4
+00:00:05,950 --> 00:00:08,458
+Önce hızlı sarsıntı.
+
+5
+00:00:08,725 --> 00:00:10,729
+Küçük ev zangırdıyor.
+
+6
+00:00:10,959 --> 00:00:13,000
+Kule neredeyse kıpırdamıyor.
+
+7
+00:00:13,389 --> 00:00:15,757
+Şimdi yavaş sarsıntı.
+
+8
+00:00:16,006 --> 00:00:18,225
+Ev zeminle birlikte gidip geliyor.
+
+9
+00:00:18,622 --> 00:00:20,916
+Kule ise salınmaya başlıyor.
+
+10
+00:00:21,379 --> 00:00:23,987
+Her binanın kendi ritmi vardır.
+
+11
+00:00:23,987 --> 00:00:25,361
+Alçak olanlar hızlıdır.
+
+12
+00:00:25,361 --> 00:00:27,253
+Yüksek olanlar yavaştır.
+
+13
+00:00:27,557 --> 00:00:29,931
+Zemin bu ritme uyunca
+
+14
+00:00:29,931 --> 00:00:32,215
+her itiş bir öncekine eklenir.
+
+15
+00:00:32,566 --> 00:00:35,430
+Salınım büyüdükçe büyür.
+
+16
+00:00:35,566 --> 00:00:37,571
+Buna rezonans denir.
+
+17
+00:00:37,809 --> 00:00:40,963
+1985'te Mexico City'yi vurdu.
+
+18
+00:00:41,221 --> 00:00:43,916
+Şehrin bir bölümü eski bir göl yatağının
+üstündedir.
+
+19
+00:00:44,155 --> 00:00:47,080
+Yumuşak kil gidip geldi,
+
+20
+00:00:47,080 --> 00:00:49,150
+yaklaşık iki saniyede bir.
+
+21
+00:00:49,482 --> 00:00:51,842
+Alçak binaların çoğu az hasar gördü.
+
+22
+00:00:51,912 --> 00:00:55,309
+44 katlı bir kule neredeyse hiç hasar
+almadı.
+
+23
+00:00:55,351 --> 00:00:57,650
+Güçlü bir çelik iskeleti
+
+24
+00:00:57,650 --> 00:00:59,921
+ve sert tabakaya inen kazıkları var,
+
+25
+00:00:59,921 --> 00:01:01,991
+33 metre derinde.
+
+26
+00:01:02,351 --> 00:01:04,374
+En ağır darbeyi ortadakiler aldı:
+
+27
+00:01:04,520 --> 00:01:06,814
+6 ile 15 kat arası.
+
+28
+00:01:07,136 --> 00:01:09,673
+Peki yüksek mi, alçak mı?
+
+29
+00:01:10,136 --> 00:01:10,982
+İkisi de değil.
+
+30
+00:01:11,192 --> 00:01:12,996
+En çok sallanan,
+
+31
+00:01:12,996 --> 00:01:15,346
+zeminin ritmine uyandır.

@@ -1,0 +1,311 @@
+1
+00:00:00,000 --> 00:00:03,431
+In nineteen eighty-five,
+an earthquake struck
+
+2
+00:00:03,471 --> 00:00:07,191
+four hundred kilometres from Mexico City.
+
+3
+00:00:07,231 --> 00:00:10,700
+Most low houses came
+through with little damage.
+
+4
+00:00:10,740 --> 00:00:13,833
+So did a forty-four storey tower.
+
+5
+00:00:13,894 --> 00:00:17,508
+But in between, more than
+three hundred buildings
+
+6
+00:00:17,548 --> 00:00:20,441
+collapsed, or were badly damaged.
+
+7
+00:00:20,481 --> 00:00:23,919
+It was as if the earthquake was choosing.
+
+8
+00:00:24,019 --> 00:00:26,208
+So, how did it choose?
+
+9
+00:00:26,812 --> 00:00:29,272
+Start with the distance.
+
+10
+00:00:29,312 --> 00:00:33,473
+An earthquake sends out
+fast shakes and slow ones.
+
+11
+00:00:33,513 --> 00:00:35,502
+The fast ones fade out early.
+
+12
+00:00:35,542 --> 00:00:38,356
+The slow ones travel far.
+
+13
+00:00:38,485 --> 00:00:40,454
+By the time they reached the city,
+
+14
+00:00:40,494 --> 00:00:43,760
+the firm ground there barely moved.
+
+15
+00:00:44,444 --> 00:00:48,029
+But part of the city
+stands on an old lake bed.
+
+16
+00:00:48,069 --> 00:00:51,450
+Soft clay, tens of metres deep.
+
+17
+00:00:51,540 --> 00:00:53,818
+Think of a bowl of jelly.
+
+18
+00:00:53,858 --> 00:00:57,604
+Nudge the bowl, and the
+jelly keeps wobbling.
+
+19
+00:00:57,675 --> 00:01:00,510
+The clay shook four to five times harder
+
+20
+00:01:00,550 --> 00:01:03,010
+than the firm ground nearby.
+
+21
+00:01:03,050 --> 00:01:05,779
+And it fell into one steady beat.
+
+22
+00:01:05,819 --> 00:01:09,210
+A full swing, every two seconds.
+
+23
+00:01:09,767 --> 00:01:12,016
+Buildings have a beat too.
+
+24
+00:01:12,056 --> 00:01:15,420
+Push a low house, and
+it snaps straight back.
+
+25
+00:01:15,460 --> 00:01:18,937
+Push a tall tower, and it takes its time.
+
+26
+00:01:19,181 --> 00:01:23,170
+If the pushes come at the
+wrong moment, not much happens.
+
+27
+00:01:23,210 --> 00:01:25,910
+But if they land right on the beat,
+
+28
+00:01:25,950 --> 00:01:28,198
+every push adds to the last.
+
+29
+00:01:28,238 --> 00:01:31,304
+The swing grows, and grows.
+
+30
+00:01:31,344 --> 00:01:33,917
+That's resonance.
+
+31
+00:01:34,652 --> 00:01:36,660
+Now, here's the strange part.
+
+32
+00:01:36,700 --> 00:01:40,535
+On paper, the two-second beat
+matched taller buildings,
+
+33
+00:01:40,575 --> 00:01:43,208
+around fifteen to thirty storeys.
+
+34
+00:01:43,248 --> 00:01:46,881
+But the worst hit had only six to fifteen.
+
+35
+00:01:46,921 --> 00:01:51,256
+Why? Because a building's beat can change.
+
+36
+00:01:51,296 --> 00:01:55,497
+When walls start to crack,
+the building gets softer.
+
+37
+00:01:55,537 --> 00:01:58,420
+And softer means slower.
+
+38
+00:01:58,460 --> 00:02:01,920
+So a medium building began
+too quick for the clay.
+
+39
+00:02:01,960 --> 00:02:04,554
+It cracked. It slowed down.
+
+40
+00:02:04,594 --> 00:02:07,562
+And it slid right into the rhythm.
+
+41
+00:02:08,108 --> 00:02:11,616
+There was another danger,
+hidden underground.
+
+42
+00:02:11,656 --> 00:02:16,327
+Some buildings stood on piles
+that ended inside the soft clay.
+
+43
+00:02:16,367 --> 00:02:19,289
+In the shaking, some of
+those piles may have slipped,
+
+44
+00:02:19,329 --> 00:02:21,690
+and the building leaned.
+
+45
+00:02:21,848 --> 00:02:23,923
+The tower was different.
+
+46
+00:02:23,963 --> 00:02:26,202
+Three hundred and sixty-one piles,
+
+47
+00:02:26,242 --> 00:02:30,212
+down to a hard layer of sand,
+thirty-three metres deep.
+
+48
+00:02:30,252 --> 00:02:31,654
+A steel frame.
+
+49
+00:02:31,694 --> 00:02:34,718
+And a beat that didn't match the ground.
+
+50
+00:02:34,758 --> 00:02:38,823
+So, can we change a
+building's beat on purpose?
+
+51
+00:02:38,863 --> 00:02:42,093
+Yes. Stiff walls make it quicker.
+
+52
+00:02:42,133 --> 00:02:44,458
+Rubber bearings make it slower,
+
+53
+00:02:44,498 --> 00:02:47,650
+and on firm ground that works very well.
+
+54
+00:02:47,690 --> 00:02:50,410
+But on this clay, a two-second bearing
+
+55
+00:02:50,450 --> 00:02:53,025
+would tune the building to the ground.
+
+56
+00:02:53,065 --> 00:02:55,823
+The cure would become the problem.
+
+57
+00:02:55,863 --> 00:02:58,477
+There's another way. Dampers,
+
+58
+00:02:58,517 --> 00:03:00,641
+like the shock absorbers in a car.
+
+59
+00:03:00,681 --> 00:03:02,458
+They don't change the beat much.
+
+60
+00:03:02,498 --> 00:03:04,898
+They soak up the swing.
+
+61
+00:03:05,440 --> 00:03:08,698
+That's why a good design
+doesn't start with the building.
+
+62
+00:03:08,738 --> 00:03:11,025
+It starts with a hole in the ground.
+
+63
+00:03:11,065 --> 00:03:13,833
+Drill down. Find the soft layers.
+
+64
+00:03:13,873 --> 00:03:15,333
+Find the firm one.
+
+65
+00:03:15,373 --> 00:03:17,593
+Measure the ground's own beat.
+
+66
+00:03:17,633 --> 00:03:21,254
+Then design a building
+that keeps a different one.
+
+67
+00:03:21,475 --> 00:03:25,060
+So, are tall buildings
+safer than short ones?
+
+68
+00:03:25,100 --> 00:03:27,973
+Not always. It depends on the ground.
+
+69
+00:03:28,013 --> 00:03:30,070
+The same building can
+ride out an earthquake
+
+70
+00:03:30,110 --> 00:03:31,522
+in one part of a city,
+
+71
+00:03:31,562 --> 00:03:33,829
+and be in trouble in another.
+
+72
+00:03:33,869 --> 00:03:36,262
+So don't just ask how tall it is.
+
+73
+00:03:36,302 --> 00:03:38,933
+Ask what it's standing on.

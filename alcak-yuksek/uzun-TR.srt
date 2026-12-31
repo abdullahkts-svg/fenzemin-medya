@@ -1,0 +1,302 @@
+1
+00:00:00,000 --> 00:00:03,431
+1985'te bir deprem oldu;
+
+2
+00:00:03,471 --> 00:00:07,191
+Mexico City'den 400 kilometre uzakta.
+
+3
+00:00:07,231 --> 00:00:10,700
+Alçak evlerin çoğu az hasarla kurtuldu.
+
+4
+00:00:10,740 --> 00:00:13,833
+44 katlı bir kule de öyle.
+
+5
+00:00:13,894 --> 00:00:17,508
+Ama ikisinin arasında, 300'den fazla bina
+
+6
+00:00:17,548 --> 00:00:20,441
+yıkıldı ya da ağır hasar gördü.
+
+7
+00:00:20,481 --> 00:00:23,919
+Sanki deprem seçim yapıyordu.
+
+8
+00:00:24,019 --> 00:00:26,208
+Peki nasıl seçti?
+
+9
+00:00:26,812 --> 00:00:29,272
+Önce mesafeye bakalım.
+
+10
+00:00:29,312 --> 00:00:33,473
+Deprem hızlı ve yavaş sarsıntılar yayar.
+
+11
+00:00:33,513 --> 00:00:35,502
+Hızlılar erken söner.
+
+12
+00:00:35,542 --> 00:00:38,356
+Yavaşlar uzağa gider.
+
+13
+00:00:38,485 --> 00:00:40,454
+Şehre vardıklarında,
+
+14
+00:00:40,494 --> 00:00:43,760
+oradaki sağlam zemin zar zor kıpırdadı.
+
+15
+00:00:44,444 --> 00:00:48,029
+Ama şehrin bir kısmı
+eski bir göl tabanında.
+
+16
+00:00:48,069 --> 00:00:51,450
+Onlarca metre derinlikte yumuşak kil.
+
+17
+00:00:51,540 --> 00:00:53,818
+Bir kâse jöle düşünün.
+
+18
+00:00:53,858 --> 00:00:57,604
+Kâseyi dürtün, jöle sallanmaya devam eder.
+
+19
+00:00:57,675 --> 00:01:00,510
+Kil 4-5 kat daha şiddetli sarsıldı,
+
+20
+00:01:00,550 --> 00:01:03,010
+yakındaki sağlam zemine göre.
+
+21
+00:01:03,050 --> 00:01:05,779
+Ve tek, düzenli bir ritme girdi.
+
+22
+00:01:05,819 --> 00:01:09,210
+Her iki saniyede bir tam salınım.
+
+23
+00:01:09,767 --> 00:01:12,016
+Binaların da bir ritmi vardır.
+
+24
+00:01:12,056 --> 00:01:15,420
+Alçak bir evi itin, hemen geri döner.
+
+25
+00:01:15,460 --> 00:01:18,937
+Yüksek bir kuleyi itin, acele etmez.
+
+26
+00:01:19,181 --> 00:01:23,170
+İtmeler yanlış anda
+gelirse pek bir şey olmaz.
+
+27
+00:01:23,210 --> 00:01:25,910
+Ama tam ritme denk gelirse,
+
+28
+00:01:25,950 --> 00:01:28,198
+her itme bir öncekine eklenir.
+
+29
+00:01:28,238 --> 00:01:31,304
+Salınım büyüdükçe büyür.
+
+30
+00:01:31,344 --> 00:01:33,917
+İşte rezonans budur.
+
+31
+00:01:34,652 --> 00:01:36,660
+Şimdi işin tuhaf yanı.
+
+32
+00:01:36,700 --> 00:01:40,535
+Kâğıt üzerinde iki saniyelik ritim
+daha yüksek binalara uyuyordu,
+
+33
+00:01:40,575 --> 00:01:43,208
+yaklaşık 15-30 katlılara.
+
+34
+00:01:43,248 --> 00:01:46,881
+Ama en ağır darbeyi 6-15 katlılar aldı.
+
+35
+00:01:46,921 --> 00:01:51,256
+Neden? Çünkü binanın ritmi değişebilir.
+
+36
+00:01:51,296 --> 00:01:55,497
+Duvarlar çatlamaya
+başlayınca bina yumuşar.
+
+37
+00:01:55,537 --> 00:01:58,420
+Yumuşak demek, yavaş demektir.
+
+38
+00:01:58,460 --> 00:02:01,920
+Yani orta boy bina başta
+kile göre fazla hızlıydı.
+
+39
+00:02:01,960 --> 00:02:04,554
+Çatladı. Yavaşladı.
+
+40
+00:02:04,594 --> 00:02:07,562
+Ve tam o ritmin içine kaydı.
+
+41
+00:02:08,108 --> 00:02:11,616
+Yer altında gizli bir tehlike daha vardı.
+
+42
+00:02:11,656 --> 00:02:16,327
+Bazı binaların kazıkları
+yumuşak kilin içinde bitiyordu.
+
+43
+00:02:16,367 --> 00:02:19,289
+Sarsıntıda bu kazıkların
+bir kısmı kaymış olabilir,
+
+44
+00:02:19,329 --> 00:02:21,690
+bina da yana yattı.
+
+45
+00:02:21,848 --> 00:02:23,923
+Kule farklıydı.
+
+46
+00:02:23,963 --> 00:02:26,202
+361 kazık,
+
+47
+00:02:26,242 --> 00:02:30,212
+33 metre derindeki sert
+kum tabakasına iniyordu.
+
+48
+00:02:30,252 --> 00:02:31,654
+Çelik iskelet.
+
+49
+00:02:31,694 --> 00:02:34,718
+Ve zemine uymayan bir ritim.
+
+50
+00:02:34,758 --> 00:02:38,823
+Peki binanın ritmini bilerek
+değiştirebilir miyiz?
+
+51
+00:02:38,863 --> 00:02:42,093
+Evet. Rijit perdeler hızlandırır.
+
+52
+00:02:42,133 --> 00:02:44,458
+Kauçuk mesnetler yavaşlatır,
+
+53
+00:02:44,498 --> 00:02:47,650
+bu da sağlam zeminde çok iyi çalışır.
+
+54
+00:02:47,690 --> 00:02:50,410
+Ama bu kilde iki saniyelik mesnet
+
+55
+00:02:50,450 --> 00:02:53,025
+binayı zeminin ritmine ayarlardı.
+
+56
+00:02:53,065 --> 00:02:55,823
+Çare, sorunun kendisi olurdu.
+
+57
+00:02:55,863 --> 00:02:58,477
+Başka bir yol var: Sönümleyiciler,
+
+58
+00:02:58,517 --> 00:03:00,641
+arabadaki amortisörler gibi.
+
+59
+00:03:00,681 --> 00:03:02,458
+Ritmi pek değiştirmezler.
+
+60
+00:03:02,498 --> 00:03:04,898
+Salınımı emerler.
+
+61
+00:03:05,440 --> 00:03:08,698
+Bu yüzden iyi bir
+tasarım binayla başlamaz.
+
+62
+00:03:08,738 --> 00:03:11,025
+Zeminde açılan bir delikle başlar.
+
+63
+00:03:11,065 --> 00:03:13,833
+Delin. Yumuşak tabakaları bulun.
+
+64
+00:03:13,873 --> 00:03:15,333
+Sağlam olanı bulun.
+
+65
+00:03:15,373 --> 00:03:17,593
+Zeminin kendi ritmini ölçün.
+
+66
+00:03:17,633 --> 00:03:21,254
+Sonra farklı ritimde bir bina tasarlayın.
+
+67
+00:03:21,475 --> 00:03:25,060
+Peki yüksek binalar
+alçaklardan daha mı güvenli?
+
+68
+00:03:25,100 --> 00:03:27,973
+Her zaman değil. Zemine bağlı.
+
+69
+00:03:28,013 --> 00:03:30,070
+Aynı bina depremi atlatabilir
+
+70
+00:03:30,110 --> 00:03:31,522
+şehrin bir yerinde,
+
+71
+00:03:31,562 --> 00:03:33,829
+başka bir yerinde ise zorlanabilir.
+
+72
+00:03:33,869 --> 00:03:36,262
+Yani yalnız ne kadar yüksek diye sormayın.
+
+73
+00:03:36,302 --> 00:03:38,933
+Neyin üzerinde durduğunu sorun.

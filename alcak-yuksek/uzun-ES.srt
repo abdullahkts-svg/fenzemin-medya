@@ -1,0 +1,308 @@
+1
+00:00:00,000 --> 00:00:03,431
+En 1985, un terremoto golpeó
+
+2
+00:00:03,471 --> 00:00:07,191
+a 400 kilómetros de Ciudad de México.
+
+3
+00:00:07,231 --> 00:00:10,700
+La mayoría de las casas
+bajas sufrió pocos daños.
+
+4
+00:00:10,740 --> 00:00:13,833
+También una torre de 44 pisos.
+
+5
+00:00:13,894 --> 00:00:17,508
+Pero entre ambas, más de 300 edificios
+
+6
+00:00:17,548 --> 00:00:20,441
+se derrumbaron o sufrieron daños graves.
+
+7
+00:00:20,481 --> 00:00:23,919
+Era como si el terremoto eligiera.
+
+8
+00:00:24,019 --> 00:00:26,208
+¿Y cómo eligió?
+
+9
+00:00:26,812 --> 00:00:29,272
+Empecemos por la distancia.
+
+10
+00:00:29,312 --> 00:00:33,473
+Un terremoto emite
+sacudidas rápidas y lentas.
+
+11
+00:00:33,513 --> 00:00:35,502
+Las rápidas se apagan pronto.
+
+12
+00:00:35,542 --> 00:00:38,356
+Las lentas llegan lejos.
+
+13
+00:00:38,485 --> 00:00:40,454
+Cuando llegaron a la ciudad,
+
+14
+00:00:40,494 --> 00:00:43,760
+el suelo firme apenas se movió.
+
+15
+00:00:44,444 --> 00:00:48,029
+Pero parte de la ciudad
+está sobre un antiguo lago.
+
+16
+00:00:48,069 --> 00:00:51,450
+Arcilla blanda, de decenas de metros.
+
+17
+00:00:51,540 --> 00:00:53,818
+Piense en un bol de gelatina.
+
+18
+00:00:53,858 --> 00:00:57,604
+Empújelo, y la gelatina sigue temblando.
+
+19
+00:00:57,675 --> 00:01:00,510
+La arcilla se sacudió de 4 a 5 veces más
+
+20
+00:01:00,550 --> 00:01:03,010
+que el suelo firme cercano.
+
+21
+00:01:03,050 --> 00:01:05,779
+Y entró en un ritmo constante.
+
+22
+00:01:05,819 --> 00:01:09,210
+Una oscilación completa cada dos segundos.
+
+23
+00:01:09,767 --> 00:01:12,016
+Los edificios también tienen un ritmo.
+
+24
+00:01:12,056 --> 00:01:15,420
+Empuje una casa baja y vuelve de golpe.
+
+25
+00:01:15,460 --> 00:01:18,937
+Empuje una torre alta y se toma su tiempo.
+
+26
+00:01:19,181 --> 00:01:23,170
+Si los empujes llegan a
+destiempo, no pasa gran cosa.
+
+27
+00:01:23,210 --> 00:01:25,910
+Pero si caen justo a ritmo,
+
+28
+00:01:25,950 --> 00:01:28,198
+cada empuje se suma al anterior.
+
+29
+00:01:28,238 --> 00:01:31,304
+La oscilación crece y crece.
+
+30
+00:01:31,344 --> 00:01:33,917
+Eso es la resonancia.
+
+31
+00:01:34,652 --> 00:01:36,660
+Ahora viene lo extraño.
+
+32
+00:01:36,700 --> 00:01:40,535
+En teoría, ese ritmo coincidía
+con edificios más altos,
+
+33
+00:01:40,575 --> 00:01:43,208
+de unos 15 a 30 pisos.
+
+34
+00:01:43,248 --> 00:01:46,881
+Pero los más dañados
+tenían solo de 6 a 15.
+
+35
+00:01:46,921 --> 00:01:51,256
+¿Por qué? Porque el ritmo de
+un edificio puede cambiar.
+
+36
+00:01:51,296 --> 00:01:55,497
+Cuando los muros se agrietan,
+el edificio se ablanda.
+
+37
+00:01:55,537 --> 00:01:58,420
+Y más blando significa más lento.
+
+38
+00:01:58,460 --> 00:02:01,920
+Así, un edificio mediano empezó
+demasiado rápido para la arcilla.
+
+39
+00:02:01,960 --> 00:02:04,554
+Se agrietó. Se volvió lento.
+
+40
+00:02:04,594 --> 00:02:07,562
+Y entró de lleno en el ritmo.
+
+41
+00:02:08,108 --> 00:02:11,616
+Había otro peligro, oculto bajo tierra.
+
+42
+00:02:11,656 --> 00:02:16,327
+Algunos edificios tenían pilotes
+que terminaban en la arcilla blanda.
+
+43
+00:02:16,367 --> 00:02:19,289
+Con las sacudidas, algunos
+pudieron deslizarse,
+
+44
+00:02:19,329 --> 00:02:21,690
+y el edificio se inclinó.
+
+45
+00:02:21,848 --> 00:02:23,923
+La torre era distinta.
+
+46
+00:02:23,963 --> 00:02:26,202
+361 pilotes,
+
+47
+00:02:26,242 --> 00:02:30,212
+hasta una capa dura de arena, a 33 metros.
+
+48
+00:02:30,252 --> 00:02:31,654
+Una estructura de acero.
+
+49
+00:02:31,694 --> 00:02:34,718
+Y un ritmo que no coincidía con el suelo.
+
+50
+00:02:34,758 --> 00:02:38,823
+¿Podemos cambiar el ritmo
+de un edificio a propósito?
+
+51
+00:02:38,863 --> 00:02:42,093
+Sí. Los muros rígidos lo aceleran.
+
+52
+00:02:42,133 --> 00:02:44,458
+Los apoyos de goma lo hacen más lento,
+
+53
+00:02:44,498 --> 00:02:47,650
+y en suelo firme eso funciona muy bien.
+
+54
+00:02:47,690 --> 00:02:50,410
+Pero en esta arcilla,
+un apoyo de dos segundos
+
+55
+00:02:50,450 --> 00:02:53,025
+pondría el edificio a ritmo con el suelo.
+
+56
+00:02:53,065 --> 00:02:55,823
+El remedio sería el problema.
+
+57
+00:02:55,863 --> 00:02:58,477
+Hay otra opción. Los amortiguadores,
+
+58
+00:02:58,517 --> 00:03:00,641
+como los de un coche.
+
+59
+00:03:00,681 --> 00:03:02,458
+No cambian mucho el ritmo.
+
+60
+00:03:02,498 --> 00:03:04,898
+Absorben la oscilación.
+
+61
+00:03:05,440 --> 00:03:08,698
+Por eso un buen diseño no
+empieza por el edificio.
+
+62
+00:03:08,738 --> 00:03:11,025
+Empieza con un agujero en el suelo.
+
+63
+00:03:11,065 --> 00:03:13,833
+Perforar. Hallar las capas blandas.
+
+64
+00:03:13,873 --> 00:03:15,333
+Hallar la firme.
+
+65
+00:03:15,373 --> 00:03:17,593
+Medir el ritmo del propio suelo.
+
+66
+00:03:17,633 --> 00:03:21,254
+Y diseñar un edificio
+con un ritmo distinto.
+
+67
+00:03:21,475 --> 00:03:25,060
+¿Son más seguros los
+edificios altos que los bajos?
+
+68
+00:03:25,100 --> 00:03:27,973
+No siempre. Depende del suelo.
+
+69
+00:03:28,013 --> 00:03:30,070
+El mismo edificio puede
+resistir un terremoto
+
+70
+00:03:30,110 --> 00:03:31,522
+en una parte de la ciudad
+
+71
+00:03:31,562 --> 00:03:33,829
+y estar en peligro en otra.
+
+72
+00:03:33,869 --> 00:03:36,262
+Así que no pregunte solo cuánto mide.
+
+73
+00:03:36,302 --> 00:03:38,933
+Pregunte sobre qué se apoya.
