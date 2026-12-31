@@ -1,0 +1,38 @@
+1
+00:00:00,050 --> 00:00:01,980
+Both buildings have piles.
+
+2
+00:00:02,230 --> 00:00:03,980
+Why did one tilt?
+
+3
+00:00:04,340 --> 00:00:06,680
+Because its piles are too short.
+
+4
+00:00:07,140 --> 00:00:08,980
+How deep does a bored pile go?
+
+5
+00:00:09,150 --> 00:00:10,580
+There is no fixed number.
+
+6
+00:00:10,740 --> 00:00:12,780
+Some reach into firm ground.
+
+7
+00:00:12,830 --> 00:00:16,330
+Others carry the load by friction with the
+soil around them.
+
+8
+00:00:16,830 --> 00:00:22,380
+We went about 12 metres in Karaköy and 30
+metres on average in Küçükçekmece.
+
+9
+00:00:22,910 --> 00:00:26,080
+The soil investigation and the design set
+the length.

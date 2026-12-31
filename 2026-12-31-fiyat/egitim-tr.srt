@@ -1,0 +1,162 @@
+1
+00:00:00,300 --> 00:00:02,950
+Üstten bakınca bu iki kazık aynı.
+
+2
+00:00:03,100 --> 00:00:05,300
+Toprağın altında değil.
+
+3
+00:00:06,360 --> 00:00:07,700
+Teklifler de böyledir.
+
+4
+00:00:08,050 --> 00:00:12,250
+Aynı görünen iki metre fiyatının içinde,
+farklı işler olabilir.
+
+5
+00:00:13,280 --> 00:00:14,400
+Önce hesap.
+
+6
+00:00:14,700 --> 00:00:18,060
+Kazık adedi çarpı boy, toplam metrajı
+verir.
+
+7
+00:00:18,100 --> 00:00:22,400
+120 kazık, 18 metre: 2.160 metre.
+
+8
+00:00:23,720 --> 00:00:26,300
+Metrajı metre fiyatıyla çarparsınız.
+
+9
+00:00:26,500 --> 00:00:30,150
+Kılıf ve kaya delgisi gibi ek kalemleri
+üstüne eklersiniz.
+
+10
+00:00:31,300 --> 00:00:33,110
+Çap küçük bir ayrıntı gibi görünür.
+
+11
+00:00:33,150 --> 00:00:39,950
+Ama 80 santimden 100 santime çıkınca,
+metre başına beton yaklaşık yüzde 56
+artar.
+
+12
+00:00:41,280 --> 00:00:45,250
+Çapı ve boyu aynı olmayan iki teklif,
+karşılaştırılmaz.
+
+13
+00:00:46,530 --> 00:00:49,450
+Şimdi iki teklifi aynı satırlara
+getirelim.
+
+14
+00:00:49,770 --> 00:00:52,850
+Düşük olanda beton var mı? Demir var mı?
+
+15
+00:00:53,020 --> 00:00:55,650
+Kılıf, makine nakli, testler?
+
+16
+00:00:57,170 --> 00:01:00,610
+Eksik satırları ekledikçe, aradaki fark
+kapanabilir.
+
+17
+00:01:00,650 --> 00:01:02,350
+Hatta tersine dönebilir.
+
+18
+00:01:04,000 --> 00:01:06,650
+Teklifte sorulacak ilk satır, kaya.
+
+19
+00:01:06,860 --> 00:01:10,740
+Sert kayada delgi yavaşlar ve genellikle
+ayrı fiyatlanır.
+
+20
+00:01:10,780 --> 00:01:14,750
+Kayanın hangi derinlikte başlamış
+sayılacağını, baştan yazın.
+
+21
+00:01:16,700 --> 00:01:18,700
+İkincisi, fazla beton.
+
+22
+00:01:19,070 --> 00:01:23,250
+Kuyu, hesaptaki silindirden geniş
+çıkabilir ve daha çok beton alır.
+
+23
+00:01:23,410 --> 00:01:24,700
+Bu farkı kim ödeyecek?
+
+24
+00:01:26,370 --> 00:01:27,900
+Üçüncüsü, kalite.
+
+25
+00:01:28,090 --> 00:01:31,100
+Beton, tremi borusuyla dipten yukarı mı
+dökülecek?
+
+26
+00:01:31,160 --> 00:01:33,800
+Süreklilik testi hangi kazıklara
+yapılacak?
+
+27
+00:01:33,880 --> 00:01:35,400
+Kusur çıkarsa ne olacak?
+
+28
+00:01:36,850 --> 00:01:40,550
+Bunlar yazmıyorsa, en önemli kısım
+belirsiz kalır.
+
+29
+00:01:41,800 --> 00:01:43,400
+Dördüncüsü, süre.
+
+30
+00:01:43,730 --> 00:01:46,550
+Kaç makine gelecek? İş kaç günde bitecek?
+
+31
+00:01:46,810 --> 00:01:48,350
+Makine beklerse ne olacak?
+
+32
+00:01:49,640 --> 00:01:50,950
+Kısacası beş soru.
+
+33
+00:01:51,120 --> 00:01:54,650
+Çap ve boy aynı mı? Hangi kalemler eksik?
+
+34
+00:01:54,780 --> 00:01:56,950
+Kaya ve fazla beton kimde?
+
+35
+00:01:57,200 --> 00:01:59,150
+Kalite nasıl kontrol edilecek?
+
+36
+00:01:59,480 --> 00:02:01,100
+İş kaç günde bitecek?
+
+37
+00:02:02,670 --> 00:02:06,150
+İki teklifi, ancak o zaman yan yana
+koyabilirsiniz.

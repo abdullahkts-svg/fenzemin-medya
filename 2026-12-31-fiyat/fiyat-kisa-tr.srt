@@ -1,0 +1,37 @@
+1
+00:00:00,000 --> 00:00:03,070
+Fore kazık fiyatı neye bağlı?
+
+2
+00:00:03,330 --> 00:00:05,640
+Önce, çapa ve boya.
+
+3
+00:00:05,720 --> 00:00:12,790
+80 santimden 100 santime çıkınca, metre
+başına beton yaklaşık yüzde 56 artar.
+
+4
+00:00:13,170 --> 00:00:14,940
+Sonra, zemine.
+
+5
+00:00:15,070 --> 00:00:17,760
+Sert kayada delgi yavaşlar.
+
+6
+00:00:17,800 --> 00:00:20,920
+Kuyu geniş çıkarsa, daha çok beton gider.
+
+7
+00:00:21,290 --> 00:00:23,210
+Bir de, teklifin içine.
+
+8
+00:00:23,300 --> 00:00:27,360
+Beton, demir, kılıf ve testler dahil mi?
+
+9
+00:00:27,800 --> 00:00:31,850
+Değilse, ucuz görünen teklif, ucuz
+olmayabilir.

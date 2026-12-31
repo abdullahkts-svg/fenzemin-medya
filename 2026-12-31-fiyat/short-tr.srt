@@ -1,0 +1,37 @@
+1
+00:00:00,050 --> 00:00:01,980
+İki binanın da kazığı var.
+
+2
+00:00:02,230 --> 00:00:03,980
+Neden biri yan yattı?
+
+3
+00:00:04,340 --> 00:00:06,680
+Çünkü kazıkları, kısa kalmış.
+
+4
+00:00:07,140 --> 00:00:08,980
+Fore kazık kaç metre iner?
+
+5
+00:00:09,150 --> 00:00:10,580
+Sabit bir rakam yok.
+
+6
+00:00:10,740 --> 00:00:12,780
+Bazısı sağlam tabakaya girer.
+
+7
+00:00:12,830 --> 00:00:16,330
+Bazısı yükü, çevresindeki zeminin
+sürtünmesiyle taşır.
+
+8
+00:00:16,830 --> 00:00:22,380
+Karaköy'de yaklaşık 12 metre,
+Küçükçekmece'de ortalama 30 metre indik.
+
+9
+00:00:22,910 --> 00:00:26,080
+Boyu, zemin etüdü ve proje belirler.
